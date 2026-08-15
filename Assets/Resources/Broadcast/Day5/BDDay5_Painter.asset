@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0c037ba70d2e2744bd6670408ca00fd, type: 3}
+  m_Name: BDDay5_Painter
+  m_EditorClassIdentifier: Assembly-CSharp::BroadcastData
+  ID: Painter
+  Title: "\u5E02\u6C11\u70ED\u7EBF \u2014\u2014 \u753B\u5BB6 The Painter"
+  DayRequirement: 5
+  Weight: 0
+  Descriptions:
+  - "\u6765\u7535\u5185\u5BB9\uFF1A\u67D0\u753B\u5BA4\uFF08Mistport Art Studio\uFF09\u6A21\u7279\u6765\u7535\u3002\u753B\u5BB6\u6B63\u5728\u753B\u4E00\u5E45\u8096\u50CF\uFF0C\u4F46\u6A21\u7279\u53D1\u73B0\u2014\u2014\u753B\u4E2D\u7684\u4EBA\u7269\u6B63\u5728\u6A21\u4EFF\u81EA\u5DF1\u7684\u8868\u60C5\u548C\u52A8\u4F5C\u3002\u6A21\u7279\u8BF4\uFF1A\"\u6211\u770B\u5230\u753B\u5BB6\u7684\u624B\u6307\u2026\u2026\u53D8\u6210\u4E86\u989C\u6599\u3002\""
+  TrueOption:
+    Name: "\u64AD\u62A5\uFF08\u771F\u8BDD\uFF09"
+    Content:
+    - Content: "Mistport Art Studio\u51FA\u73B0\u4E0D\u660E\u827A\u672F\u73B0\u8C61\uFF0C\u5EFA\u8BAE\u5E02\u6C11\u907F\u514D\u63A5\u89E6\u8BE5\u753B\u5BA4\u4EFB\u4F55\u8096\u50CF\u4F5C\u54C1\u3002\u82E5\u53D1\u73B0\u8096\u50CF\u4E0E\u771F\u4EBA\u52A8\u4F5C\u540C\u6B65\uFF0C\u8BF7\u7ACB\u5373\u711A\u6BC1\u3002"
+    Effects:
+    - Type: 0
+      less: 1
+      Value: 3
+    - Type: 1
+      less: 0
+      Value: 4
+    - Type: 2
+      less: 1
+      Value: 2
+  FalseOption:
+    Name: "\u4E0D\u64AD\u62A5\uFF08\u5047\u8BDD\uFF09"
+    Content:
+    - Content: "Mistport Art Studio\u6B63\u5728\u5F00\u5C55\u524D\u536B\u827A\u672F\u5B9E\u9A8C\uFF0C\u8BF7\u5E02\u6C11\u4E0D\u8981\u5E72\u6270\u827A\u672F\u521B\u4F5C\u3002"
+    Effects:
+    - Type: 0
+      less: 0
+      Value: 2
+    - Type: 1
+      less: 1
+      Value: 2
+    - Type: 2
+      less: 0
+      Value: 2

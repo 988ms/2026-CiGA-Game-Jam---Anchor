@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdae33fc6ee57f47bd0ca56cc51680d, type: 3}
+  m_Name: MLDay2Start
+  m_EditorClassIdentifier: Assembly-CSharp::DayMonoLogue
+  ID: Day2Start
+  monoLogues:
+  - DayRequirement: 2
+    Nodes:
+    - "\u4ECA\u5929\u51CC\u6668\u4E09\u70B9\u7684\u65F6\u5019\uFF0C\u4FE1\u53F7\u65AD\u4E86\u3002\u7535\u89C6\u7A81\u7136\u81EA\u5DF1\u6253\u5F00\u4E86\u3002"
+    - "\u5BC6\u5BC6\u9EBB\u9EBB\u7684\u96EA\u82B1\u91CC\u51FA\u73B0\u4E86\u4E00\u4E2A\u4EBA\uFF0C\u662F\u6211\uFF0C\u6211\u5728\u64AD\u62A5\u6628\u5929\u7684\u65B0\u95FB\u3002"
+    - "\u7535\u6CE2\u4F1A\u628A\u6211\u9001\u5230\u96FE\u6E2F\u5E02\u7684\u6BCF\u4E00\u53F0\u7535\u89C6\u673A\u91CC\u5417\uFF1F"
+    Effects:
+    - Type: 0
+      less: 1
+      Value: 2

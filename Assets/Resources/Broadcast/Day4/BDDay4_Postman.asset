@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0c037ba70d2e2744bd6670408ca00fd, type: 3}
+  m_Name: BDDay4_Postman
+  m_EditorClassIdentifier: Assembly-CSharp::BroadcastData
+  ID: Postman
+  Title: "\u5E02\u6C11\u70ED\u7EBF \u2014\u2014 \u90AE\u5DEE The Postman"
+  DayRequirement: 4
+  Weight: 0
+  Descriptions:
+  - "\u6765\u7535\u5185\u5BB9\uFF1A\u591A\u4E2A\u8857\u533A\u5C45\u6C11\u62A5\u544A\u6536\u5230\u7A7A\u4FE1\u5C01\u3002\u4FE1\u5C01\u4E0A\u5199\u7740\u81EA\u5DF1\u7684\u540D\u5B57\uFF0C\u4F46\u5730\u5740\u662F\"7
+    days\"\u3002\u90AE\u5DEE\u662F\u4E00\u4F4D\u7A7F\u65E7\u5236\u670D\u7684\u8001\u4EBA\u3002\u6536\u5230\u4FE1\u5C01\u7684\u4EBA\u5F00\u59CB\u6570\u65E5\u5B50\u3002\u6536\u5230\u4FE1\u5C01\u7684
+    Mrs. White \u8BF4\uFF1A\"\u4ECA\u5929\u662F\u7B2C3\u5929\u3002\u6211\u611F\u89C9\u6211\u7684\u8BB0\u5FC6\u5728\u6D88\u5931\u3002\""
+  TrueOption:
+    Name: "\u64AD\u62A5\uFF08\u771F\u8BDD\uFF09"
+    Content:
+    - Content: "\u96FE\u6E2F\u5E02\u90AE\u653F\u7CFB\u7EDF\u51FA\u73B0\u4E0D\u660E\u90AE\u4EF6\uFF0C\u5EFA\u8BAE\u5E02\u6C11\u62D2\u6536\u65E0\u53D1\u4EF6\u4EBA\u4FE1\u5C01\u3002\u82E5\u5DF2\u6536\u5230\uFF0C\u8BF7\u52FF\u6253\u5F00\u5E76\u7ACB\u5373\u711A\u6BC1\u3002"
+    Effects:
+    - Type: 0
+      less: 1
+      Value: 3
+    - Type: 1
+      less: 0
+      Value: 4
+    - Type: 2
+      less: 1
+      Value: 2
+  FalseOption:
+    Name: "\u4E0D\u64AD\u62A5\uFF08\u5047\u8BDD\uFF09"
+    Content:
+    - Content: "\u90AE\u653F\u7CFB\u7EDF\u6B63\u5E38\u8FD0\u4F5C\uFF0C\u7A7A\u4FE1\u5C01\u5C5E\u4E8E\u5206\u62E3\u9519\u8BEF\uFF0C\u8BF7\u5404\u4F4D\u5E02\u6C11\u7EF4\u62A4\u793E\u4F1A\u79E9\u5E8F\uFF0C\u52FF\u8981\u4F20\u64AD\u8C23\u8A00\u3002"
+    Effects:
+    - Type: 0
+      less: 0
+      Value: 2
+    - Type: 1
+      less: 1
+      Value: 2
+    - Type: 2
+      less: 0
+      Value: 2

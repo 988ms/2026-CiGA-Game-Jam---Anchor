@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: af7dd530ab1c05b4ea988246bba7f9f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2330341952424557022
+    second: End_C3_0
+  - first:
+      213: 2917119503551532023
+    second: End_C3_1
+  - first:
+      213: 901651833446827212
+    second: End_C3_2
+  - first:
+      213: 6560936753350264937
+    second: End_C3_3
+  - first:
+      213: 7876330200370085213
+    second: End_C3_4
+  - first:
+      213: -5844009958764919835
+    second: End_C3_5
+  - first:
+      213: 2231751937646654271
+    second: End_C3_6
+  - first:
+      213: -7703412553869835945
+    second: End_C3_7
+  - first:
+      213: 8301425329420735833
+    second: End_C3_8
+  - first:
+      213: 9073726382175767776
+    second: End_C3_9
+  - first:
+      213: -2579309367295539205
+    second: End_C3_10
+  - first:
+      213: -2461154465123868850
+    second: End_C3_11
+  - first:
+      213: 5052529591790420563
+    second: End_C3_12
+  - first:
+      213: -8575977183655970035
+    second: End_C3_13
+  - first:
+      213: -6621959312657796488
+    second: End_C3_14
+  - first:
+      213: -891092521200668327
+    second: End_C3_15
+  - first:
+      213: -3022835023352383989
+    second: End_C3_16
+  - first:
+      213: 4075495596956088024
+    second: End_C3_17
+  - first:
+      213: 975898151817511083
+    second: End_C3_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: End_C3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1039
+        width: 1152
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9b477b8a9075020800000000000000
+      internalID: 2330341952424557022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 947
+        width: 1152
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb8d80abb0bb7820800000000000000
+      internalID: 2917119503551532023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 907
+        width: 1152
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc48dabb09f438c00800000000000000
+      internalID: 901651833446827212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815
+        width: 1152
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9684f3147312d0b50800000000000000
+      internalID: 6560936753350264937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 787
+        width: 1152
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d7dbe26985e4d60800000000000000
+      internalID: 7876330200370085213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 747
+        width: 1152
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3c8f7c7e7e5eea0800000000000000
+      internalID: -5844009958764919835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 663
+        width: 1152
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33f73e1096c8fe10800000000000000
+      internalID: 2231751937646654271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_7
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 731
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751cd40c81bf71590800000000000000
+      internalID: -7703412553869835945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_8
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 731
+        width: 50
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9559d81ba56943370800000000000000
+      internalID: 8301425329420735833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_9
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 731
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec4da6e11a5ced70800000000000000
+      internalID: 9073726382175767776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_10
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 731
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf70384dbc3743cd0800000000000000
+      internalID: -2579309367295539205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 619
+        width: 1152
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fdce0cd0938ddd0800000000000000
+      internalID: -2461154465123868850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_12
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 655
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35241dfe4e03e1640800000000000000
+      internalID: 5052529591790420563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_13
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 655
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bb45e50320cf880800000000000000
+      internalID: -8575977183655970035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 515
+        width: 1152
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87231fbf6131a14a0800000000000000
+      internalID: -6621959312657796488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 507
+        width: 1152
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951b3dbb21432a3f0800000000000000
+      internalID: -891092521200668327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 459
+        width: 1152
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06b87adf8bbc06d0800000000000000
+      internalID: -3022835023352383989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 367
+        width: 1152
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d67c3c07a11f8830800000000000000
+      internalID: 4075495596956088024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: End_C3_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 347
+        width: 1152
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba00b04d2361b8d00800000000000000
+      internalID: 975898151817511083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      End_C3_0: 2330341952424557022
+      End_C3_1: 2917119503551532023
+      End_C3_10: -2579309367295539205
+      End_C3_11: -2461154465123868850
+      End_C3_12: 5052529591790420563
+      End_C3_13: -8575977183655970035
+      End_C3_14: -6621959312657796488
+      End_C3_15: -891092521200668327
+      End_C3_16: -3022835023352383989
+      End_C3_17: 4075495596956088024
+      End_C3_18: 975898151817511083
+      End_C3_2: 901651833446827212
+      End_C3_3: 6560936753350264937
+      End_C3_4: 7876330200370085213
+      End_C3_5: -5844009958764919835
+      End_C3_6: 2231751937646654271
+      End_C3_7: -7703412553869835945
+      End_C3_8: 8301425329420735833
+      End_C3_9: 9073726382175767776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdae33fc6ee57f47bd0ca56cc51680d, type: 3}
+  m_Name: MLDay3_CollectorFalse
+  m_EditorClassIdentifier: Assembly-CSharp::DayMonoLogue
+  ID: CollectorFalse
+  monoLogues:
+  - DayRequirement: 3
+    Nodes:
+    - "34\u9897\u7259\u662F\u8FDB\u5316\u3002Dr. X\u5728\u5899\u4E0A\u6302\u7684\u4E0D\u662F\u7259\u9F7F\uFF0C\u662F\u5BA2\u6237\u7684\u5FE0\u8BDA\u5EA6\u3002\u6211\u5E2E\u4ED6\u8F9F\u8C23\uFF0C\u4ED6\u4E0B\u6B21\u6D17\u7259\u5F97\u7ED9\u6211\u6253\u6298\u3002"
+    Effects: []

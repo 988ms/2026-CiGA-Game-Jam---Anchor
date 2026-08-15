@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0c037ba70d2e2744bd6670408ca00fd, type: 3}
+  m_Name: test
+  m_EditorClassIdentifier: Assembly-CSharp::BroadcastData
+  ID: test
+  Title: "\u6211\u5E02\u51FA\u73B0\u5927\u91CF\u5C0F\u732B\u54AA"
+  DayRequirement: 114
+  Weight: 514
+  TrueOption:
+    Name: "\u8FD9\u4E0D\u662F\u5C0F\u732B\u54AA\uFF0C\u4FDD\u6301\u8B66\u6212\uFF01"
+    Content:
+    - Content: "\u6211\u5E02\u51FA\u73B0\u5927\u91CF\u5C0F\u732B\u54AA"
+    - Content: "\u4F46\u5B83\u4EEC\u4E0D\u662F\u5C0F\u732B\u54AA\uFF0C\u5B83\u4EEC\u662F\u5C0F\u9752\u86D9\uFF01"
+    Effects:
+    - Type: 0
+      less: 1
+      Value: 13
+    - Type: 2
+      less: 1
+      Value: 20
+    - Type: 1
+      less: 0
+      Value: 20
+  FalseOption:
+    Name: "\u544A\u8BC9\u5E02\u6C11\uFF0C\u4E0D\u8981\u60CA\u614C"
+    Content:
+    - Content: "\u6211\u5E02\u51FA\u73B0\u5927\u91CF\u5C0F\u732B\u54AA"
+    - Content: "\u4F46\u53EA\u662F\u5C0F\u732B\u54AA\uFF0C\u5927\u5BB6\u4E0D\u8981\u60CA\u614C"
+    Effects:
+    - Type: 1
+      less: 0
+      Value: 14
+    - Type: 2
+      less: 1
+      Value: 18

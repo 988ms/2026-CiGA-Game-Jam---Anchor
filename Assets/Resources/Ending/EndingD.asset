@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d151f439f0b20624b806acf0ca61c5fc, type: 3}
+  m_Name: EndingD
+  m_EditorClassIdentifier: Assembly-CSharp::EndingData
+  ID: EndingD
+  BlackScreenOnly: 1
+  Content:
+  - Content: "MBC\u63D0\u9192\u60A8\uFF0C\u7531\u4E8E\u8BBE\u5907\u6545\u969C\uFF0C\u4FE1\u53F7\u4E2D\u65AD\u2026\u2026"

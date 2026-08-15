@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdae33fc6ee57f47bd0ca56cc51680d, type: 3}
+  m_Name: MLDay4_DancerFalse
+  m_EditorClassIdentifier: Assembly-CSharp::DayMonoLogue
+  ID: DancerFalse
+  monoLogues:
+  - DayRequirement: 4
+    Nodes:
+    - "\u5929\u9E45\u6E56\u5012\u7740\u8DF3\uFF0C\u591A\u524D\u536B\u3002\u827A\u672F\u6C38\u8FDC\u662F\u827A\u672F\uFF0C\u8FD9\u660E\u660E\u53EB\u6C89\u6D78\u5F0F\u5148\u950B\u620F\u5267\u3002\u96FE\u6E2F\u5E02\u7684\u9B3C\u5012\u662F\u6BD4\u5E02\u6C11\u66F4\u61C2\u7EF4\u6301\u516C\u5171\u79E9\u5E8F\u3002"
+    Effects: []

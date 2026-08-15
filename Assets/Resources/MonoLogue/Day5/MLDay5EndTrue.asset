@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdae33fc6ee57f47bd0ca56cc51680d, type: 3}
+  m_Name: MLDay5EndTrue
+  m_EditorClassIdentifier: Assembly-CSharp::DayMonoLogue
+  ID: Day5EndTrue
+  monoLogues:
+  - DayRequirement: 5
+    Nodes:
+    - "\u5E0C\u671B\u662F\u5728\u4E0B\u6C34\u9053\u91CC\u987A\u7740\u6C34\u6D41\u5F80\u524D\u7684\u7EB8\u98DE\u673A\u3002\u5B83\u6CA1\u6709\u91CD\u91CF\uFF0C\u4F46\u662F\u5B83\u98DE\u5F97\u5F88\u5FEB\u3002"
+    Effects: []
